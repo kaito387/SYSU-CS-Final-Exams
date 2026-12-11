@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="中山大学本科期末复习资料，按学期和课程浏览真题、参考答案、笔记和习题。">
+    <title>中大期末复习资料</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./catalog.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="./">SYSU <span>FINALS</span></a>
+        <a class="github" href="https://github.com/kaito387/SYSU-CS-Final-Exams">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+    <main class="container">
+      <div class="intro">
+        <h1>中大期末复习资料</h1>
+        <p>我在准备中大本科课程期末时整理的资料，包括历年试卷、参考答案、复习笔记和习题。</p>
+      </div>
+
+      <div class="controls" hidden>
+        <div class="field search-field">
+          <label for="search">搜索资料</label>
+          <input type="search" id="search" placeholder="例如：操作系统 2025、离散数学 答案" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="semester">学期</label>
+          <select id="semester"><option value="">全部学期</option>$semester_options</select>
+        </div>
+        <div class="field">
+          <label for="course">课程</label>
+          <select id="course"><option value="">全部课程</option></select>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <p id="result-count" aria-live="polite">$total 份资料</p>
+        <button type="button" id="reset" hidden>清除筛选</button>
+      </div>
+      <p id="empty" class="empty" hidden>没有找到符合条件的资料。可以试试课程名、年份，或清除筛选。</p>
+      <div id="catalog">$catalog</div>
+    </main>
+  </body>
+</html>
